@@ -16,3 +16,4 @@ function greet(name, greeting = "שלום"){
 }
 
 console.log(greet("שירה", "בוקר טוב"));
+
