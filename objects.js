@@ -1,10 +1,10 @@
 // חלק ב
 // ב1 אובייקט
 let book = {
-    title: "אתה שם",
-    author: "ליבי קליין",
-    pages: 597,
-    price: 99,
+    title: "דופליקטים",
+    author: "יונה ספיר",
+    pages: 530,
+    price: 50,
     instock: true
 };
 console.log(`שם הספר: ${book.title}, מספר העמודים: ${book.pages}`);
@@ -33,12 +33,12 @@ function createBook(title, author, pages, price = 50) {
     };
 }
 
-let book2 = createBook("כי אתה עמדי", "ליבי קליין", 790, 89);
+let book2 = createBook("מהללאל", "מיה קינן", 918, 80);
 //document.body.innerHTML += bookCard(book2);
 document.body.innerHTML = `<div class="books">${bookCard(book)} ${bookCard(book2)}</div>`;
 
 
-// ב4 אובייקט עובר להפניה
+// ב4 אובייקט  להפניה
 function discount(b, percent) {
     b.price -= percent*b.price/100;
 }
